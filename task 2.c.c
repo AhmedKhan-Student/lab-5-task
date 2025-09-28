@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main() {
+    int powerOn;
+    char lightColor;
+    
+    printf("Enter power status (1 = On, 0 = Off): ");
+    scanf("%d", &powerOn);
+
+    if (powerOn == 1) {
+        
+        printf("Enter light color (R = Red, Y = Yellow, G = Green): ");
+        scanf(" %c", &lightColor);  
+
+        if (lightColor == 'R') {
+            printf("Stop\n");
+        }
+        else if (lightColor == 'Y') {
+            printf("Caution\n");
+        }
+        else if (lightColor == 'G') {
+            printf("Go\n");
+        }
+        else {
+            printf("Invalid light color\n");
+        }
+    }
+    else {
+    
+        printf("Signal Off\n");
+    }
+
+    return 0;
+}
+
